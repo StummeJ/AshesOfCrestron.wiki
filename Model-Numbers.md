@@ -4,8 +4,10 @@
 
 ### HD Digital Media Distribution
 * DM-MD16x16
+
 #### Input Cards
 * DMC-4K-HD
+
 #### Output Cards
 * DMC-4K-CO-HD
 
