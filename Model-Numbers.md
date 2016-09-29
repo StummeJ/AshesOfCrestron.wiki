@@ -11,6 +11,9 @@
 #### Output Cards
 * DMC-4K-CO-HD
 
+### Displays
+* TSW-1050-TTK-B-S
+
 ## Audio
 * Soundweb London BLU-100 DSP
 * DBX AFS2
