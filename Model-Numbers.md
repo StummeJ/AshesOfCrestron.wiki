@@ -14,6 +14,9 @@
 ### Displays
 * TSW-1050-TTK-B-S
 
+### TV Distribution Points
+* DM-RMC-4K-100-C (UNVERIFIED)
+
 ## Audio
 * Soundweb London BLU-100 DSP
 * DBX AFS2
