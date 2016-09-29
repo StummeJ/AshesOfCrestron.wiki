@@ -1,6 +1,6 @@
 ## Crestron
 ### Advanced Control Processor
-* 3 Series
+* 3 Series CP3N
 
 ### HD Digital Media Distribution
 * DM-MD16x16
